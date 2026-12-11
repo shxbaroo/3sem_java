@@ -1,0 +1,11 @@
+10
+ru-RU;12,5
+en-US;10.25
+de-DE;1.234,50
+fr-FR;1 000,75
+be-BY;-2,5
+en-US;abc
+ru-RU;12.34
+xx-XX;15,5
+en-US;1e309
+de-DE;
